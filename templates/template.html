@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Template</title>
+</head>
+<body>
+    <form action="/ascii-art" method="POST">
+    <h1>Ascii Art Web</h1>
+    <p>Write a word that you'd like printed in the box below</p>
+    <textarea name="text" rows="3" cols="20"></textarea>
+    <br>
+    
+    <p>Choose a banner of your choice from the options below</p>
+    <input type="radio" id="standard" name="banner" value="standard" checked>
+    <label for="standard">Standard</label><br>
+    <input type="radio" id="shadow" name="banner" value="shadow">
+    <label for="shadow">Shadow</label><br>
+    <input type="radio" id="thinkertoy" name="banner" value="thinkertoy">
+    <label for="thinkertoy">Thinkertoy</label><br>
+    <button type="submit">Generate</button>
+    </form>
+    <pre>{{.Result}}</pre>
+
+</body>
+</html>
